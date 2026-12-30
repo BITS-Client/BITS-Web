@@ -256,12 +256,12 @@
 												<div class="cta-content">
 													{#if cta?.title}
 														<h4 class="cta-title">
-															<span class="cta-hl-1"
-																>{cta.title?.split(' ').slice(0, 2).join(' ')}</span
-															>
-															<span class="cta-hl-2"
-																>{cta.title?.split(' ').slice(2).join(' ')}</span
-															>
+															<span class="cta-hl-1">
+																{cta.title?.split(' ').slice(0, 2).join(' ')}
+															</span>
+															<span class="cta-hl-2">
+																{cta.title?.split(' ').slice(2).join(' ')}
+															</span>
 														</h4>
 													{/if}
 													{#if cta?.subtitle}

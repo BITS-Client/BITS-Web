@@ -123,10 +123,11 @@
 							<span
 								class="related-category-badge"
 								style="background: {relatedPost.categoryColor || 'var(--color-primary)'}"
-								>{relatedPost.categoryLabel ||
-									(relatedPost.category || '').charAt(0).toUpperCase() +
-										(relatedPost.category || '').slice(1)}</span
 							>
+								{relatedPost.categoryLabel ||
+									(relatedPost.category || '').charAt(0).toUpperCase() +
+										(relatedPost.category || '').slice(1)}
+							</span>
 						</div>
 						<div class="related-content">
 							<h3 class="related-card-title">{relatedPost.title}</h3>

@@ -141,9 +141,9 @@
 									: ''}"
 								onclick={() => handleTocClick(section.id)}
 							>
-								<span class="text-xs font-semibold text-blue-600 dark:text-blue-400 min-w-6"
-									>{String(index + 1).padStart(2, '0')}</span
-								>
+								<span class="text-xs font-semibold text-blue-600 dark:text-blue-400 min-w-6">
+									{String(index + 1).padStart(2, '0')}
+								</span>
 								<span>{section.title}</span>
 							</button>
 						{/each}
