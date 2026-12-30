@@ -51,8 +51,10 @@
 				<div class="flex-1">
 					<span
 						class="block text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-1"
-						>{sectionLabel} {String(index + 1).padStart(2, '0')}</span
 					>
+						{sectionLabel}
+						{String(index + 1).padStart(2, '0')}
+					</span>
 					<h2 class="text-2xl font-bold text-gray-900">
 						{section.title}
 					</h2>
